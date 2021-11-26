@@ -4,3 +4,10 @@
 
 - https://realpython.com/beautiful-soup-web-scraper-python/
   - Tutorial on webscraping in Python using Beautiful Soup
+
+# Notes
+
+## Static vs. dynamic sites
+- can we assume that all content we're scraping is static?
+- could we run into trouble because of JavaScript?
+  - ie., some sites may require JS to even get to the content - we need to check this for all websites
