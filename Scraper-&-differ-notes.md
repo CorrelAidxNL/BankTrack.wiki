@@ -5,6 +5,9 @@
 - https://realpython.com/beautiful-soup-web-scraper-python/
   - Tutorial on webscraping in Python using Beautiful Soup
 
+- https://www.selenium.dev/documentation/
+  - For JS-heavy websites we might need to use a proper browser for scraping - selenium allows this
+
 # Notes
 
 ## Static vs. dynamic sites
