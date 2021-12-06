@@ -6,7 +6,22 @@
 2.  [Crédit Agricole](#orgdb125a5)
     1.  [Links](#org38be95e)
     2.  [Files](#org14f4656)
-3.  [General comments](#orga44dce5)
+3.  Bank of Montreal
+    1.  Links
+    2.  Files
+4.  Barclays
+    1.  Links
+    2.  Files
+5.  BBVA
+    1.  Links
+    2.  Files
+6.  BNP Paribas
+    1.  Links
+    2.  Files
+7.  Banco Santander
+    1.  Links
+    2.  Files
+8.  [General comments](#orga44dce5)
 
 
 <a id="orgeeae15d"></a>
@@ -111,6 +126,101 @@ Pdf file links named by integer, but documents have proper name. Those I opened
 were .doc or .docx documents exported to pdf, as visible in their metadata (and
 in the document footer).
 
+# Bank of Montreal
+Banktrack linked page - https://our-impact.bmo.com/?ecid=corpresp
+
+Reports page accesible through:
+
+    <a href="/reports/" title="Reports" class="tl-header-mega"><span>Reports</span></a>
+
+## Links
+PDF links end with .pdf and discoverable through href.
+
+    <a id="" class="link" alt="Download 2020 Climate Report" target="_blank" title="2020 Climate Report PDF" 
+    href="https://our-impact.bmo.com/wp-content/uploads/2021/03/BMO-2020-Climate-Report-2.pdf">Download Report (1.2 MB)</a>
+
+## Files
+Good metadata - title, created at, modified at
+
+# Barclays
+Banktrack linked page - https://home.barclays/society/esg-resource-hub/statements-and-policy-positions/
+
+PDF report files are available directly on the linked page.
+
+## Links
+PDF links end with .pdf and discoverable through href.
+
+    <a title="Opens in a new window" 
+    href="/content/dam/home-barclays/documents/citizenship/our-reporting-and-policy-positions/Forestry-and-Agricultural-Commodities-Statement.pdf" 
+    target="_blank">Forestry and Agricultural Commodities (148KB)</a>
+
+Found inside a pretty nested structure though.
+
+## Files
+Created at and modified at metadata is available, but titles are not very informative e.g. "Barclays Report"
+
+# BBVA
+Banktrack policy link - https://shareholdersandinvestors.bbva.com/sustainability-and-responsible-banking/
+
+Report file page is accessible through:
+
+    <a href="https://shareholdersandinvestors.bbva.com/sustainability-and-responsible-banking/presentaciones-e-informes/">Presentations and             reports</a>
+
+`#2020` is appended once on the page.
+
+## Links
+PDF links end with .pdf and discoverable through href.
+
+    <a href="https://shareholdersandinvestors.bbva.com/wp-content/uploads/2021/06/TCFD-Report-Dec20_Eng.pdf" target="_blank" 
+    class="cta-primary blue">Download PDF</a>
+
+Struggled to find other policies that Banktrack already stores, not even by using the bank site search feature. Had to use site search using Google.
+
+## Files
+Created at and modified at metadata is available, but not title.
+
+
+# BNP Paribas
+Banktrack linked page - https://group.bnpparibas/en/group/bnp-paribas-a-leader-in-sustainable-finance
+
+A lot of policy descriptions on the banktrack link page.
+
+The sector policy reports are available through
+
+    <a href="https://group.bnpparibas/en/financing-investment-policies" target="_blank" 
+    class="greenbox-link">Our sector policies</a>
+
+Struggled to find other policies that Banktrack already stores without using google site search.
+
+## Link
+PDF links end with .pdf and discoverable through href.
+
+    <a class="greenbox-link" 
+    href="https://group.bnpparibas/uploads/file/csr_sector_policy_defence_final_2017_en_v_3.pdf" 
+    target="_blank">Our Defence sector policy</a>
+
+## Files
+Created at and modified at metadata is available, but not title. At least some are doc files converted to PDF.
+
+
+# Banco Santander
+
+Banktrack linked page - https://www.santander.com/es/nuestro-compromiso/politicas 
+
+Original page is in Spanish. The english version is accessible through - https://www.santander.com/en/nuestro-compromiso/politicas 
+
+A number of PDF report links are available on this page already.
+
+## Link
+PDF links end with .pdf and discoverable through href.
+
+    <a title="Abre en ventana nueva" 
+    href="/content/dam/santander-com/es/contenido-paginas/nuestro-compromiso/pol%C3%ADticas/do-Pol%C3%ADtica%20de%20derechos%20humanos-es.pdf"    
+    target="_blank">Política de derechos humanos</a>
+
+## Files
+Good metadata - title, created at, modified at. Though file name and titles are in spanish
+
 
 <a id="orga44dce5"></a>
 
@@ -130,4 +240,9 @@ in the document footer).
     and link URLs may be different - we may want to have additional checks to see
     if a document is supposed to be the same, or group/cluster documents based on
     metadata.
+
+
+- Seems like there is one page containing report files, either the page banktrack links or a page that can be found by matching for “report”, “policy”, “statement”. However these pages do not seem to have all reports that banktrack stores.
+
+
 
