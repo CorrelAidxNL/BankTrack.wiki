@@ -6,22 +6,31 @@
 2.  [Crédit Agricole](#orgdb125a5)
     1.  [Links](#org38be95e)
     2.  [Files](#org14f4656)
-3.  Bank of Montreal
+3.  [China Construction Bank](#org61c4d34)
+    1.  [Links](#orgc9844b0)
+    2.  [Files](#org741993e)
+4.  [China CITIC Bank](#org0da7f1d)
+    1.  [Links](#org7e426e7)
+    2.  [Files](#orgab937b3)
+5.  [Commerzbank](#org8698c92)
+    1.  [Links](#org608e2cf)
+    2.  [Files](#org1b633af)
+6.  Bank of Montreal
     1.  Links
     2.  Files
-4.  Barclays
+7.  Barclays
     1.  Links
     2.  Files
-5.  BBVA
+8.  BBVA
     1.  Links
     2.  Files
-6.  BNP Paribas
+9.  BNP Paribas
     1.  Links
     2.  Files
-7.  Banco Santander
+10. Banco Santander
     1.  Links
     2.  Files
-8.  [General comments](#orga44dce5)
+11. [General comments](#orga44dce5)
 
 
 <a id="orgeeae15d"></a>
@@ -125,6 +134,100 @@ main website, but with different document names.
 Pdf file links named by integer, but documents have proper name. Those I opened
 were .doc or .docx documents exported to pdf, as visible in their metadata (and
 in the document footer).
+
+## China Construction Bank
+
+No link to proper site from BankTrack.
+Checking their website yields some possibly relevant links:
+<http://en.ccb.com/en/investorv3/greenbond/zzgg/list_1.html> (Green, social and
+sustainability bond)
+<http://en.ccb.com/en/investorv3/greenbond/20210429_1619687957.html>
+
+<http://en.ccb.com/en/investorv3/hottopic/list_1.html?ptId=10> - not yet in BT I believe.
+
+It's all standard HTML that should be easy to scrape.
+
+
+<a id="orgc9844b0"></a>
+
+### Links
+
+    <dd><a href ="/en/investor/20210429_1619687957/20210429171923851497.pdf" title="1.2020 CCB GSS Bond Annual Report ">1.2020 CCB GSS Bond Annual Report </a></dd>
+
+
+<a id="org741993e"></a>
+
+### Files
+
+Standard pdf
+
+
+<a id="org0da7f1d"></a>
+
+## China CITIC Bank
+
+No proper CSR website.
+<http://www.citicbank.com/about/introduction/socialresponsibility/2020/> links to
+CSR documents, but it's in Chinese so I'm not sure it's really relevant.
+
+
+<a id="org7e426e7"></a>
+
+### Links
+
+<http://www.citicbank.com/about/introduction/socialresponsibility/2020/> has a
+new tab that needs to be clicked per year, so updating this would mean adding
+the new year when available. In general, the code here seems very 'custom' (and
+bad).
+
+The actual link to the pdf is inside of inline JS (not visible here):
+
+    </style>
+    <ul class="gz_li">
+    
+        <a href="https://www.citicbank.com/about/introduction/socialresponsibility/202106/P020210611558203406261.pdf" target="_blank""><li><p class="gz_p1">2020-12-31</p><p class="gz_p2"> 中信银行股份2020年度可持续发展报告-中文版</p></li></a>
+    
+        <a href="https://www.citicbank.com/about/introduction/socialresponsibility/202106/P020210611557920944720.pdf" target="_blank""><li><p class="gz_p1">2020-12-31</p><p class="gz_p2"> 中信银行股份2020年度可持续发展报告-英文版</p></li></a>
+    
+    </ul>
+    <style>
+
+
+<a id="orgab937b3"></a>
+
+### Files
+
+<https://www.citicbank.com/about/introduction/socialresponsibility/202106/P020210611558203406261.pdf>
+
+standard pdf, working metadata.
+
+
+<a id="org8698c92"></a>
+
+## Commerzbank
+
+<https://www.commerzbank.de/en/nachhaltigkeit/nachhaltigkeitsstandards/positionen_und_richtlinien/positionen_und_richtlinien.html>
+<https://www.commerzbank.de/en/nachhaltigkeit/index.html>
+
+Basic website that is scrapable.
+
+
+<a id="org608e2cf"></a>
+
+### Links
+
+Detailed link with .pdf, alongside a fileinfo span that includes filesize. Link
+inlaid in main body text.
+
+    <a href="/media/nachhaltigkeit/nfe/Commerzbank_NFR_2020.pdf" title="commerzbank.com/NFR2019" alt="Combined separate non-financial report 2020 (PDF, 249)" target="_blank" class="_blank">Combined separate non-financial report 2020</a><span class="fileinfo"> (<acronym xml:lang="en" title="Portable Document Format">PDF</acronym>, 249 <acronym xml:lang="en" title="Kilobyte">kB</acronym>)</span>
+
+
+<a id="org1b633af"></a>
+
+### Files
+
+Pdf exported from Word with adequate metadata.
+
 
 # Bank of Montreal
 Banktrack linked page - https://our-impact.bmo.com/?ecid=corpresp
